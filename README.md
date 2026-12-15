@@ -1,11 +1,10 @@
 <div align="center">
 
-<h1>KingStop</h1>
+<h1>KingStop · Paper trading</h1>
 
-**An open-source trading-intelligence and paper-trading platform that runs on your machine.**
-Live market views, technical and ML signals, paper portfolios, risk management, backtesting,
-prediction markets, social trading, and AI-assisted research in one authenticated web app
-(colloquially *KingsWork*).
+**Backtest a strategy against historical data, track a simulated portfolio and inspect risk without placing real trades.**
+
+[Open demo](https://kingswork-ruddy.vercel.app) · [Backtest engine](backend/backtesting/engine.py) · [Risk tests](backend/tests/test_risk_manager.py)
 
 <p>
 <a href="https://github.com/0xMudit/kingswork-trading-platform/actions/workflows/ci.yml"><img src="https://github.com/0xMudit/kingswork-trading-platform/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
